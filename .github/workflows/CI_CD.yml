@@ -15,12 +15,14 @@ on:
 jobs:
   shared_ci_cd:
     permissions:
+      checks: write
       contents: read
 
-    uses: mu88/common/.github/workflows/ci-cd.yml@64331fcb11e9aa73b704ed8b0298272ce90658d2 # main
+    uses: mu88/common/.github/workflows/ci-cd.yml@42de48dbb0ec703f1870ac04e090eb3310fa7de9 # main
     with:
-      dotnet-cache-dependencies-via-lock-file: false # by default, NuGet lock files are used. However, ElectronNET seem to have issues with that
-      sonar-additional-params: ' ' # neither code coverage nor additional Sonar parameters are used in this project
+      dotnet-test-filter: 'TestCategory=Unit|TestCategory=Integration|TestCategory=System'
+      runs-on: windows-latest
+      sonar-additional-params: ' ' # no SonarQube.Analysis.xml
       sonar-key: mu88_ElectronWebsiteWrapper
     secrets:
       sonar-token: ${{ secrets.SONAR_TOKEN }}

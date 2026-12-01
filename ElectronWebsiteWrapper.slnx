@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ElectronWebsiteWrapper.csproj" />
+  <Project Path="Tests/ElectronWebsiteWrapper.SystemTests/ElectronWebsiteWrapper.SystemTests.csproj" />
+</Solution>
