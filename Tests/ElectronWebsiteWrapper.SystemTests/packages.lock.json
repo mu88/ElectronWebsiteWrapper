@@ -4,11 +4,11 @@
     "net11.0": {
       "ElectronNET.Core": {
         "type": "Direct",
-        "requested": "[0.6.0, )",
-        "resolved": "0.6.0",
-        "contentHash": "5TUdZyWgOVaQFYnQgjeGzA7seN8qtV//dApVdkimS63cG0sJlsM7IS2DsmOjAadvo/0O0AEP46JwveyosDVLuA==",
+        "requested": "[0.7.0, )",
+        "resolved": "0.7.0",
+        "contentHash": "5ooNa2iPKASzM0tuVNdEYrQVSMcapA9dpx8yq8z8LdFSpSAGqNS24Wwrk/QEh/tGALfmuUAmTWQHlJIXPBeC+Q==",
         "dependencies": {
-          "ElectronNET.Core.API": "0.6.0"
+          "ElectronNET.Core.API": "0.7.0"
         }
       },
       "FluentAssertions": {
@@ -160,8 +160,8 @@
       },
       "ElectronNET.Core.API": {
         "type": "Transitive",
-        "resolved": "0.6.0",
-        "contentHash": "eEkWwOMRg8A4ZAzSuR8GyB/7d4NUik/fS4N48KC7/jQrxhh3iQBh/Ip6LWyWOqGjNM3njXjgmQSYf0a1JfCp/Q==",
+        "resolved": "0.7.0",
+        "contentHash": "bmU5y4whsFt27cM6qjg+1StZH81pEj+tr9cWOzrR/hxNne6vyGF8mLtnWNVupjHHj0+cvRtJsVoEZJ4c2EY60g==",
         "dependencies": {
           "SocketIOClient": "3.1.2",
           "System.Drawing.Common": "8.0.22"
@@ -451,8 +451,8 @@
         "type": "Project",
         "dependencies": {
           "AspNetCoreAnalyzers": "[0.3.0, )",
-          "ElectronNET.Core": "[0.6.0, )",
-          "ElectronNET.Core.AspNet": "[0.6.0, )",
+          "ElectronNET.Core": "[0.7.0, )",
+          "ElectronNET.Core.AspNet": "[0.7.0, )",
           "mu88.Shared": "[9.0.1, )"
         }
       },
@@ -464,11 +464,11 @@
       },
       "ElectronNET.Core.AspNet": {
         "type": "CentralTransitive",
-        "requested": "[0.6.0, )",
-        "resolved": "0.6.0",
-        "contentHash": "klhlMKev3UEKGDUhj1CL5Y5wNfxdoz3wHwg4863R6AjMfLjWtwwYUgYrFuupAEg/ApZIHZanl3v7EEcIkfg++A==",
+        "requested": "[0.7.0, )",
+        "resolved": "0.7.0",
+        "contentHash": "/XKJ7Kx46r3ui2JKeKvegQ8y1KOcry/hXwM5MxZ0H1c4FhI269SgwWWIzSIRQEaoa5+69LPHtP3BsHZApEMzyA==",
         "dependencies": {
-          "ElectronNET.Core.API": "0.6.0"
+          "ElectronNET.Core.API": "0.7.0"
         }
       },
       "IDisposableAnalyzers": {
@@ -479,7 +479,7 @@
       },
       "Meziantou.Analyzer": {
         "type": "CentralTransitive",
-        "requested": "[3.0.342, )",
+        "requested": "[3.0.343, )",
         "resolved": "3.0.322",
         "contentHash": "aaynUqEHHeD0v1/RDW/Rq3d/gRkF8bRKJcvblhvuvyTAB+hGuzgFl4pBD9g6jGu+VqMWPinEGqu4hzG12TtnqQ=="
       },
